@@ -13,6 +13,23 @@ cp .env.example .env   # add GitHub username + token
 # drop resume.pdf in resume/
 npm install
 ```
+Fine-grained PAT (
+Create at: github.com/settings/tokens
+
+Account permissions
+
+Permission	Access
+Administration
+Read and write (needed to create a new repo)
+Repository permissions (for repos the token can access)
+
+Permission	Access
+Contents
+Read and write (push code)
+Metadata
+Read (required)
+Workflows
+Read and write (Actions workflow file)
 
 Open in **Cursor** and type **`start`**. See **[`START.md`](./START.md)** for the full flow.
 
